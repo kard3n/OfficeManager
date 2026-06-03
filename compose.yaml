@@ -1,0 +1,47 @@
+version: '0.0.1'
+services:
+    backend_om:
+        container_name: office_manager_backend
+        build:
+            context: ./backend
+            dockerfile: Dockerfile
+        ports:
+            - "8080:8080"
+        depends_on:
+            - db
+        restart: unless-stopped
+        environment:
+            SPRING_DATASOURCE_URL: ${DATABASE_URL:-jdbc:postgresql://db:5432/office_manager}
+            SPRING_DATASOURCE_USERNAME: ${DATABASE_USER}
+            SPRING_DATASOURCE_PASSWORD: ${DATABASE_PASSWORD}
+            SPRING_JPA_HIBERNATE_DDL_AUTO: update
+            OAUTH_CLIENT_ID: ${OAUTH_CLIENT_ID}
+            OAUTH_CLIENT_SECRET: ${OAUTH_CLIENT_SECRET}
+            FRONTEND_URL: ${FRONTEND_URL}
+            DEV: false
+            MATTERMOST_BASEURL: ${MATTERMOST_BASEURL}
+            MATTERMOST_BOT_TOKEN: ${MATTERMOST_BOT_TOKEN}
+            MATTERMOST_ENABLED: ${MATTERMOST_ENABLED:-false}
+            MATTERMOST_GROUPCHANNEL: ${MATTERMOST_GROUPCHANNEL}
+    db:
+        container_name: db
+        image: 'postgres:18.1-alpine'
+        ports:
+            - 5432:5432
+        restart: unless-stopped
+        environment:
+            POSTGRES_USER: ${DATABASE_USER}
+            POSTGRES_PASSWORD: ${DATABASE_PASSWORD}
+            POSTGRES_DB: office_manager
+        volumes:
+            - postgres_data:/var/lib/postgresql/
+    frontend_om:
+        container_name: office_manager_frontend
+        build:
+            context: ./frontend
+            dockerfile: Dockerfile
+        ports:
+            - "3000:3000"
+        restart: unless-stopped
+volumes:
+    postgres_data:

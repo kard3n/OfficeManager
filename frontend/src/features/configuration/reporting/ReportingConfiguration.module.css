@@ -1,0 +1,20 @@
+.iconSelect {
+  padding: 4px 0;
+}
+
+.iconSelectButton {
+  padding: 4px;
+  height: auto;
+  line-height: 1;
+  border-radius: 8px;
+  border: 2px solid transparent;
+}
+
+.iconSelectButton:hover {
+  border-color: var(--ant-color-border, #eee);
+}
+
+.iconSelectButtonSelected {
+  border-color: var(--ant-color-primary, #2563eb) !important;
+  background: color-mix(in srgb, var(--ant-color-primary, #2563eb) 8%, transparent 92%) !important;
+}

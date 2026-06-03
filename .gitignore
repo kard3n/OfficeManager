@@ -1,0 +1,72 @@
+# === Root .gitignore ===
+# Covers: Kotlin + Gradle backend, React + Vite frontend, IDEs, OS files
+
+# -------------------------
+# OS / System Files
+# -------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
+
+# -------------------------
+# IDEs / Editors
+# -------------------------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# -------------------------
+# Node / Frontend
+# -------------------------
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.vite/
+frontend/.parcel-cache/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# If you use Ant Design custom theme build cache:
+frontend/.antd-theme-cache/
+
+# -------------------------
+# Gradle / Kotlin Backend
+# -------------------------
+backend/.gradle/
+backend/build/
+backend/out/
+backend/bin/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Kotlin / IntelliJ build output
+**/out/
+**/build/
+
+# -------------------------
+# Logs / Temp / Misc
+# -------------------------
+logs/
+*.out
+*.pid
+*.seed
+tmp/
+temp/
+.cache/
+.gradle/
+
+postgres_data
+.env

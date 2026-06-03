@@ -1,0 +1,605 @@
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* ===================================================================
+     CommonComponents
+     General-purpose shared styles used across the application.
+ =================================================================== */
+
+/* ===================================================================
+   PageHeader styles
+ =================================================================== */
+
+.pageHeaderRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pageHeaderActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 768px) {
+  .pageHeaderRow {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 8px;
+  }
+
+  .pageHeaderActions {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 8px;
+  }
+
+  .primaryButton {
+    margin-left: 0;
+  }
+}
+
+/* ===================================================================
+   InfoTile
+ =================================================================== */
+
+.infoTileCard {
+  padding: 6px;
+}
+
+.infoTileGreen {
+  background: color-mix(
+    in srgb,
+    var(--ant-success-color, #16a34a) 8%,
+    var(--ant-color-bg-container, #fff) 92%
+  );
+  border: 1px solid
+    color-mix(in srgb, var(--ant-success-color, #16a34a) 20%, var(--ant-color-border, #eee) 80%);
+}
+
+.cardInner {
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTopRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topIconBox {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(
+    --topIconBoxBg,
+    color-mix(
+      in srgb,
+      var(--ant-color-bg-container, #fff) 88%,
+      var(--ant-color-primary, #2563eb) 12%
+    )
+  );
+}
+
+.topIconBoxGreen {
+  --topIconBoxBg: color-mix(
+    in srgb,
+    var(--ant-success-color, #16a34a) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.topIconBoxBlue {
+  --topIconBoxBg: color-mix(
+    in srgb,
+    var(--ant-color-primary, #2563eb) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.topIconBoxOrange {
+  --topIconBoxBg: color-mix(
+    in srgb,
+    var(--ant-warning-color, #fb923c) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.topIconBoxPurple {
+  --topIconBoxBg: color-mix(
+    in srgb,
+    var(--ant-purple-color, #a78bfa) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.topIconBoxYellow {
+  --topIconBoxBg: color-mix(
+    in srgb,
+    var(--ant-yellow-color, #dcbc0b) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.topIconBoxRed {
+  --topIconBoxBg: color-mix(
+    in srgb,
+    var(--ant-error-color, #ff4d4f) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.tileTopText {
+  font-size: 12px;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+.tileMainText {
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px;
+}
+
+.tileSubText {
+  font-size: 12px;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.prominentTileSubText {
+  font-size: 12px;
+}
+
+/* Info Tiles Grid */
+.tilesGrid {
+  display: grid;
+  gap: 16px;
+  grid-auto-rows: 1fr;
+}
+
+@media (max-width: 1024px) {
+  .tilesGrid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ===================================================================
+    LabeledCard
+ =================================================================== */
+.tileCardHeaderRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tileCardHeaderContent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.tileCard .ant-card-head {
+  border-bottom: none;
+  padding-top: 24px;
+  padding-bottom: 12px;
+}
+.tileCard .ant-card-body {
+  padding-top: 16px;
+}
+.tileCardHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0 6px;
+}
+.tileCardTitle {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  padding-top: 16px;
+  margin: 0;
+}
+.tileCardSubtitle {
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px;
+  padding-bottom: 6px;
+  margin: 0;
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* ===================================================================
+    SmallListItem
+ =================================================================== */
+.listCardItem {
+  background: var(--ant-color-bg-container, #fff);
+  border: 1px solid var(--ant-color-border, #eee);
+  padding: 10px;
+  border-radius: 8px;
+}
+.listCardItemHighlighted {
+  background: var(--ant-color-bg-container, #fff);
+  border: 1px solid var(--ant-color-border, #eee);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ant-color-primary, #2563eb) 14%, transparent 86%);
+}
+
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.listItemRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.mutedButton {
+  background: color-mix(
+    in srgb,
+    var(--ant-color-border, #eee) 14%,
+    var(--ant-color-bg-container, #fff) 86%
+  );
+  border: 1px solid color-mix(in srgb, var(--ant-color-border, #eee) 60%, transparent 40%);
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  box-shadow: none;
+  padding: 4px 10px;
+}
+.mutedButton:hover {
+  background: color-mix(
+    in srgb,
+    var(--ant-color-border, #eee) 18%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+}
+
+.listItemActions {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-width: 120px;
+}
+
+.actionButtonBlue {
+  background: var(--ant-color-primary, #2563eb);
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.actionButtonBlue:hover {
+  opacity: 0.95;
+}
+
+.actionSubText {
+  font-size: 12px;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+@media (max-width: 640px) {
+  .listItemActions {
+    min-width: 0;
+    margin-top: 8px;
+    flex: 0 0 auto;
+    max-width: 110px;
+  }
+}
+
+@media (max-width: 640px) {
+  .actionSubText {
+    text-align: end;
+  }
+}
+
+.listItemTexts {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.listItemTitle {
+  font-weight: 600;
+}
+
+/* ===================================================================
+    OpenRequests
+ =================================================================== */
+
+.declineAcceptRow {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+
+/* ===================================================================
+    Text with Icon
+ =================================================================== */
+
+.textWithIconContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: start;
+  gap: 8px;
+}
+
+
+/* ===================================================================
+    icon Boxes
+ =================================================================== */
+
+.iconBox {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  background: var(--ant-color-bg-container, #fff);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.iconBoxGreen {
+  width: 48px;
+  height: 48px;
+  background: color-mix(
+    in srgb,
+    var(--ant-success-color, #16a34a) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.iconBoxBlue {
+  background: color-mix(
+    in srgb,
+    var(--ant-color-primary, #2563eb) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+}
+
+.iconBoxGreen svg {
+  color: var(--ant-success-color, #16a34a);
+}
+.iconBoxBlue svg {
+  color: var(--ant-color-primary, #2563eb);
+}
+
+.iconBoxOrange {
+  width: 48px;
+  height: 48px;
+  background: color-mix(
+    in srgb,
+    var(--ant-warning-color, #fb923c) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.iconBoxPurple {
+  width: 48px;
+  height: 48px;
+  background: color-mix(
+    in srgb,
+    var(--ant-purple-color, #7649fe) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.iconBoxYellow {
+  width: 48px;
+  height: 48px;
+  background: color-mix(
+    in srgb,
+    var(--ant-yellow-color, #dcbc0b) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.iconBoxRed {
+  width: 48px;
+  height: 48px;
+  background: color-mix(
+    in srgb,
+    var(--ant-error-color, #ff4d4f) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.iconBoxGray {
+  background-color: var(--ant-color-fill-tertiary);
+}
+
+.iconBoxTeal {
+  background: color-mix(in srgb, #0d9488 12%, var(--ant-color-bg-container, #fff) 88%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.iconBoxCyan {
+  background: color-mix(in srgb, #0891b2 12%, var(--ant-color-bg-container, #fff) 88%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.iconBoxPink {
+  background: color-mix(in srgb, #db2777 12%, var(--ant-color-bg-container, #fff) 88%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.iconBoxIndigo {
+  background: color-mix(in srgb, #ad46e5 12%, var(--ant-color-bg-container, #fff) 88%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+.iconBoxLime {
+  background: color-mix(in srgb, #8ab802 12%, var(--ant-color-bg-container, #fff) 88%);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.iconBoxOrange svg {
+  color: var(--ant-warning-color, #fb923c);
+}
+.iconBoxPurple svg {
+  color: var(--ant-purple-color, #7649fe);
+}
+.iconBoxTeal svg {
+  color: #0d9488;
+}
+.iconBoxCyan svg {
+  color: #0891b2;
+}
+.iconBoxPink svg {
+  color: #db2777;
+}
+.iconBoxIndigo svg {
+  color: #ad46e5;
+}
+.iconBoxLime svg {
+  color: #8ab802;
+}
+
+.topIconBoxGreen svg {
+  color: var(--ant-success-color, #16a34a);
+}
+.topIconBoxBlue svg {
+  color: var(--ant-color-primary, #2563eb);
+}
+.topIconBoxOrange svg {
+  color: var(--ant-warning-color, #fb923c);
+}
+.topIconBoxPurple svg {
+  color: var(--ant-purple-color, #7649fe);
+}
+.topIconBoxYellow svg {
+  color: var(--ant-yellow-color, #dcbc0b);
+}
+.topIconBoxRed svg {
+  color: var(--ant-error-color, #ff4d4f);
+}
+
+.iconBoxYellow svg {
+  color: var(--ant-yellow-color, #dcbc0b);
+}
+.iconBoxRed svg {
+  color: var(--ant-error-color, #ff4d4f);
+}
+
+.iconBoxGray svg {
+    color: var(--ant-color-text-tertiary, #717182);
+}
+
+/* ===================================================================
+    CRUD Table
+ =================================================================== */
+
+.crudTableContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  gap: 8px;
+}
+
+.crudTable {
+  width: 100%;
+}
+
+/* ===================================================================
+   OpenRequest
+ =================================================================== */
+.textContent {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.descriptionLine {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.prominentTileSubText {
+  font-size: 12px;
+  color: var(--ant-color-text, rgba(0, 0, 0, 0.88));
+  font-weight: 500;
+}
+
+.declineAcceptRow {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  justify-content: flex-end;
+}

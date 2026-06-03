@@ -1,0 +1,308 @@
+/* Component-specific styles for ActiveGameView.
+   Shared overlay/field layout lives in GameFullscreen.module.css. */
+
+/* ===== Content ===== */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 24px 32px;
+  gap: 20px;
+}
+
+/* ===== Score ===== */
+.scoreRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.scoreRed {
+  font-size: 72px;
+  font-weight: 800;
+  color: #ef4444;
+  line-height: 1;
+  min-width: 64px;
+  text-align: right;
+}
+
+.scoreBlue {
+  font-size: 72px;
+  font-weight: 800;
+  color: #3b82f6;
+  line-height: 1;
+  min-width: 64px;
+  text-align: left;
+}
+
+.scoreSeparator {
+  font-size: 52px;
+  font-weight: 300;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  line-height: 1;
+}
+
+/* ===== Player card ===== */
+.playerCard {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--ant-color-border, #eee);
+  background: var(--ant-color-bg-container, #fff);
+}
+
+.playerCardRed {
+  border-left: 3px solid rgba(239, 68, 68, 0.6);
+}
+
+.playerCardBlue {
+  border-right: 3px solid rgba(59, 130, 246, 0.6);
+}
+
+.playerCardTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.playerCardActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 4px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--ant-color-border, #eee);
+}
+
+.playerCardActions :global(.ant-btn-text) {
+  background: var(--ant-color-fill-secondary, rgba(0, 0, 0, 0.04));
+  border-radius: 6px;
+}
+
+.playerCardActions :global(.ant-btn-text:hover) {
+  background: var(--ant-color-fill, rgba(0, 0, 0, 0.08));
+}
+
+.playerCardCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.circleRed {
+  border-color: rgba(239, 68, 68, 0.7);
+  color: #ef4444;
+}
+
+.circleBlue {
+  border-color: rgba(59, 130, 246, 0.7);
+  color: #3b82f6;
+}
+
+.playerCardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.playerCardLabel {
+  font-size: 10px;
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.25));
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.playerCardName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ant-color-text, #0a0a0a);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== Foosball field ===== */
+.field {
+  flex: 1;
+  background: #166534;
+  border-top: 2px solid #14532d;
+  border-bottom: 2px solid #14532d;
+  min-height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Tappable halves */
+.tapHalf {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  z-index: 3;
+  padding: 0;
+  transition: background 0.08s;
+}
+
+.tapHalf:not(:disabled):active {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.tapHalf:disabled {
+  cursor: wait;
+}
+
+.tapHalfRed { left: 0; }
+.tapHalfBlue { right: 0; }
+
+/* Tap hints */
+.tapHintLeft,
+.tapHintRight {
+  position: absolute;
+  bottom: 8px;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.3);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.tapHintLeft {
+  left: 50%;
+  transform: translateX(calc(-100% - 14px));
+}
+
+.tapHintRight {
+  left: 50%;
+  margin-left: 14px;
+}
+
+/* ===== Bottom two-column section (queue + eliminated) ===== */
+.bottomSection {
+  width: 100%;
+  max-width: 1000px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.bottomColumn {
+  background: var(--ant-color-bg-container, #fff);
+  border: 1px solid var(--ant-color-border, #eee);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.columnHeader {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.playerRowEliminated {
+  opacity: 0.5;
+}
+
+.addPlayerBtn:global(.ant-btn-text) {
+  background: var(--ant-color-fill-secondary, rgba(0, 0, 0, 0.04));
+  border-radius: 6px;
+}
+
+.addPlayerBtn:global(.ant-btn-text:hover) {
+  background: var(--ant-color-fill, rgba(0, 0, 0, 0.08));
+}
+
+.emptyHint {
+  font-size: 13px;
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.25));
+  padding: 4px 0;
+}
+
+/* ===== Responsive (component-specific overrides) ===== */
+
+@media (max-width: 900px) {
+  .playerCard {
+    flex: 1;
+  }
+
+  .scoreRed,
+  .scoreBlue {
+    font-size: 52px;
+  }
+
+  .tapHintLeft {
+    top: auto;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(calc(-100% - 14px));
+    white-space: normal;
+  }
+
+  .tapHintRight {
+    top: auto;
+    bottom: 8px;
+    left: 50%;
+    margin-left: 14px;
+    transform: none;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 499px) {
+  .playerCard {
+    flex: none;
+  }
+
+  /*
+   * Tap hints: reposition in landscape coords so they appear centered
+   * in the correct half after 90° CW rotation, then counter-rotate text.
+   * Formula (90° CW): portrait(x,y) = landscape(y, 1-x)
+   * → Red center  (portrait 50%, 25%) = landscape left:25%, top:50%
+   * → Blue center (portrait 50%, 75%) = landscape left:75%, top:50%
+   */
+  .tapHintLeft {
+    top: 50%;
+    bottom: auto;
+    left: 25%;
+    transform: translate(-50%, -50%) rotate(-90deg);
+    white-space: nowrap;
+  }
+
+  .tapHintRight {
+    top: 50%;
+    bottom: auto;
+    left: 75%;
+    margin-left: 0;
+    transform: translate(-50%, -50%) rotate(-90deg);
+    white-space: nowrap;
+  }
+
+  /* Lists stacked */
+  .bottomSection {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,78 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.profilePictureContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    gap: 16px;
+}
+
+.profilePictureTextContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+
+.personalInfoContentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+    height: 100%;
+}
+
+.coffeeDrinkerSwitchContainer {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    width: 100%;
+    align-items: center;
+}
+
+.coffeeDrinkerText {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.coffeePlanTagContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+    align-items: start;
+}
+
+.preferencesContentContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+    height: 100%;
+    justify-content: start;
+}
+
+.preferencesCard {
+    height: 100%;
+}
+
+.personalInfoCard {
+    height: 100%;
+}
+
+.hintCard {
+    background-color: var(--ant-color-primary-bg);
+}
+
+.tinyCardContent {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 8px;
+}

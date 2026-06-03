@@ -1,0 +1,262 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tabsRow {
+  margin-top: 16px;
+}
+
+.tabContent {
+  padding: 12px 0;
+  min-height: 120px;
+}
+
+
+/* ===================================================================
+   Report Tile
+ =================================================================== */
+
+.listItemTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+.listItemLeft {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex: 1 1 auto;
+}
+.listItemActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.actionButtons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.listItemDetails {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 12px;
+  gap: 8px;
+  padding-left: 60px;
+}
+
+@media (max-width: 600px) {
+  .listItemTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .listItemActions {
+    width: 100%;
+    margin-top: 8px;
+    justify-content: flex-start;
+  }
+  .actionButtons {
+    width: 100%;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+  .listItemDetails {
+    padding-left: 0px;
+  }
+  .actionButtons > :global(button) {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+}
+.listItemTexts {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.listItemTitle {
+  font-weight: 600;
+}
+
+/* ===================================================================
+   Category Badge
+ =================================================================== */
+.categoryBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.categoryBadgeDefault {
+  background: color-mix(
+    in srgb,
+    var(--ant-color-primary, #2563eb) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  color: var(--ant-color-primary, #2563eb);
+}
+
+.categoryBadgeGreen {
+  background: color-mix(
+    in srgb,
+    var(--ant-success-color, #16a34a) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  color: var(--ant-success-color, #16a34a);
+}
+
+.categoryBadgeOrange {
+  background: color-mix(
+    in srgb,
+    var(--ant-warning-color, #fb923c) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  color: var(--ant-warning-color, #fb923c);
+}
+
+.categoryBadgePurple {
+  background: color-mix(
+    in srgb,
+    var(--ant-purple-color, #7649fe) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  color: var(--ant-purple-color, #7649fe);
+}
+
+.categoryBadgeYellow {
+  background: color-mix(
+    in srgb,
+    var(--ant-yellow-color, #dcbc0b) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  color: var(--ant-yellow-color, #dcbc0b);
+}
+
+.categoryBadgeRed {
+  background: color-mix(
+    in srgb,
+    var(--ant-error-color, #ff4d4f) 12%,
+    var(--ant-color-bg-container, #fff) 88%
+  );
+  color: var(--ant-error-color, #ff4d4f);
+}
+
+.categoryBadgeTeal {
+  background: color-mix(in srgb, #0d9488 12%, var(--ant-color-bg-container, #fff) 88%);
+  color: #0d9488;
+}
+
+.categoryBadgeCyan {
+  background: color-mix(in srgb, #0891b2 12%, var(--ant-color-bg-container, #fff) 88%);
+  color: #0891b2;
+}
+
+.categoryBadgeIndigo {
+  background: color-mix(in srgb, #ad46e5 12%, var(--ant-color-bg-container, #fff) 88%);
+  color: #ad46e5;
+}
+
+.categoryBadgeLime {
+  background: color-mix(in srgb, #8ab802 12%, var(--ant-color-bg-container, #fff) 88%);
+  color: #8ab802;
+}
+
+
+/* ===================================================================
+   Create Report Modal
+ =================================================================== */
+
+.categoryGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-height: 260px;
+  overflow-y: auto;
+}
+
+.categoryGridButton {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 12px;
+  height: auto;
+  border: 1.5px solid var(--ant-color-border, #d9d9d9);
+  border-radius: 8px;
+  background: var(--ant-color-bg-container, #fff);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  min-width: 80px;
+}
+
+.categoryGridButton:hover {
+  border-color: var(--ant-color-primary, #2563eb);
+}
+
+.categoryGridButtonSelected {
+  border-color: var(--ant-color-primary, #2563eb);
+  background: color-mix(
+    in srgb,
+    var(--ant-color-primary, #2563eb) 8%,
+    var(--ant-color-bg-container, #fff) 92%
+  );
+}
+
+.categoryGridLabel {
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+  color: var(--ant-color-text, #222);
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemListButton {
+  text-align: left;
+  padding: 8px 12px;
+  border: 1.5px solid var(--ant-color-border, #d9d9d9);
+  border-radius: 6px;
+  background: var(--ant-color-bg-container, #fff);
+  cursor: pointer;
+  font-size: 14px;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.itemListButton:hover {
+  border-color: var(--ant-color-primary, #2563eb);
+}
+
+.itemListButtonSelected {
+  border-color: var(--ant-color-primary, #2563eb);
+  background: color-mix(
+    in srgb,
+    var(--ant-color-primary, #2563eb) 8%,
+    var(--ant-color-bg-container, #fff) 92%
+  );
+  font-weight: 500;
+}
+

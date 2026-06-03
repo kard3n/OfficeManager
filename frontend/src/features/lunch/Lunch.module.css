@@ -1,0 +1,354 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sectionHeader :global(.ant-card-body) {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.sectionHeaderGray {
+    background-color: var(--ant-color-fill-quaternary);
+    border: 1px solid var(--ant-color-fill);
+}
+
+.sectionHeaderBlueGreen {
+    background: linear-gradient(to right, var(--ant-blue-1), var(--ant-green-1));
+}
+
+.eventsListContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lunchEventCard :global(.ant-card-body) {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.lunchEventCardTitle {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.lunchEventCardTag {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 4px;
+    margin: 0;
+}
+
+.votingCard {
+    border: 1px solid var(--ant-color-primary);
+    border-left: 4px solid var(--ant-color-primary);
+}
+
+.orderingCard {
+    border: 1px solid var(--ant-green);
+    border-left: 4px solid var(--ant-green);
+}
+
+.archivedCard {
+    border: 1px solid var(--ant-color-fill);
+    border-left: 4px solid var(--ant-color-fill);
+}
+
+.lunchEventCardTagColumn {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.lunchEventCardExpandButton {
+    min-height: 32px;
+    min-width: 32px;
+}
+
+.lunchEventCardDeadline :global(.ant-descriptions-view table) {
+    width: auto;
+}
+
+.lunchEventCardDeadlineLine {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.lunchEventCardExpandedArea {
+    display: flex;
+    flex-direction: column;
+}
+
+.restaurantPollForm {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.restaurantList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.restaurantCard :global(.ant-card-body) {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    width: 100%;
+}
+
+.restaurantCardSelected {
+    border: 1px solid var(--ant-color-primary);
+    background-color: var(--ant-color-primary-bg);
+}
+
+.restaurantCardContent {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+}
+
+.restaurantInfoSection {
+    width: 100%;
+    min-width: 0;
+}
+
+.restaurantNameContainer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.restaurantNameCategory {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 16px;
+    text-wrap: nowrap;
+    min-width: 0;
+}
+
+.restaurantVotes {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 16px;
+    text-wrap: nowrap;
+    justify-content: flex-end;
+
+    :global(.ant-tag) {
+        margin: 0;
+    }
+}
+
+.voteButtonContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.voteMenuUrlContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.orderListContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.orderList {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 510px;
+    overflow-y: auto;
+    padding-right: 12px;
+}
+
+.orderItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.orderTitleRow {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.orderItemRow {
+    margin-left: 8px;
+}
+
+.orderCardInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.orderListButtonContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.changePhaseButtonContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.createFormContent {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    :global(.ant-picker) {
+        width: 100%;
+    }
+}
+
+.restaurantCheckbox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+}
+
+.restaurantCheckboxGroup {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    padding: 8px 16px 8px 8px;
+    gap: 8px;
+    max-height: 160px;
+    overflow-y: auto;
+    border: 1px solid var(--ant-color-border);
+    border-radius: var(--ant-border-radius);
+}
+
+.restaurantsField {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 0 8px 8px;
+
+
+    :global(.ant-form-item) {
+        margin-bottom: 0;
+    }
+}
+
+.selectAllRestaurants {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    padding-right: 16px;
+}
+
+.guestOrderLayout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 48px;
+}
+
+.guestOrderTitle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+}
+
+.guestOrderCard {
+    max-width: 500px;
+    width: 50%;
+    min-width: 250px;
+
+    :global(.ant-card-body) {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 768px) {
+    .guestOrderCard {
+        width: 100%;
+        min-width: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+}
+
+.guestOrderCardTitle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 0;
+    gap: 4px;
+
+    :global(.ant-descriptions-item-content) {
+        font-weight: normal;
+    }
+}
+
+.guestOrderMenuInput {
+    pointer-events: none;
+
+    a {
+        pointer-events: auto;
+    }
+}
+
+.guestOrderSuccess {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.orderCardTitle {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.verticalDescriptionsNoPadding :global(.ant-descriptions-item) {
+    padding: 0 !important;
+}
+
+.noNotice :global(.ant-alert-message) {
+    font-style: italic;
+}

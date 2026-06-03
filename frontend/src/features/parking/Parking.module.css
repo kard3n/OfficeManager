@@ -1,0 +1,240 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===================================================================
+   Layout: Content Row
+   Two-column layout for the calendar and the date-reservations pane.
+   - Desktop/tablet: split 50:50
+   - Small screens: stack vertically
+ =================================================================== */
+.contentRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* equal 50:50 split */
+  gap: 16px;
+  align-items: start;
+}
+
+.contentRow > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+@media (max-width: 1024px) {
+  .contentRow {
+    grid-template-columns: 1fr; /* stack */
+  }
+}
+
+/* ===================================================================
+   ReservationCalendar
+   Styles for the monthly calendar view within the parking feature.
+ =================================================================== */
+.calendarHeader {
+  margin-bottom: 8px;
+}
+
+.calendarGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.weekdayRow {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+.weekdayCell {
+  text-align: center;
+  font-size: 12px;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+.weekRow {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.dayCell {
+  background: var(--ant-color-bg-container, #fff);
+  border: 1px solid var(--ant-color-border, #eee);
+  border-radius: 8px;
+  padding: 8px;
+  min-height: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.dayCellMuted {
+  opacity: 0.5;
+}
+
+.dayNumber {
+  color: var(--ant-color-text, #0a0a0a);
+}
+.dayNumberMuted {
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+.dayOccupancy {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.5));
+}
+
+.todayCell {
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ant-color-primary, #2563eb) 14%, transparent 86%);
+}
+
+/* Legend dot used by calendars and small legends. Kept generic so multiple
+   features can reuse the same visual token. */
+.calendarLegend {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  align-items: center;
+}
+.legendItem {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  font-size: 13px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-right: 2px;
+  margin-left: 4px;
+}
+.dotGreen {
+  background: color-mix(
+    in srgb,
+    var(--ant-success-color, #16a34a) 18%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+}
+.dotBlue {
+  background: color-mix(
+    in srgb,
+    var(--ant-warning-color, #fb923c) 18%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+}
+.dotRed {
+  background: color-mix(
+    in srgb,
+    var(--ant-error-color, #ff4d4f) 18%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+}
+
+.dayCellReserved {
+  background: color-mix(
+    in srgb,
+    var(--ant-success-color, #16a34a) 18%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+  border: 1px solid
+    color-mix(in srgb, var(--ant-success-color, #16a34a) 28%, var(--ant-color-border, #eee) 72%);
+}
+.dayCellWaiting {
+  background: color-mix(
+    in srgb,
+    var(--ant-warning-color, #fb923c) 18%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+  border: 1px solid
+    color-mix(in srgb, var(--ant-warning-color, #fb923c) 28%, var(--ant-color-border, #eee) 72%);
+}
+.dayCellFull {
+  background: color-mix(
+    in srgb,
+    var(--ant-error-color, #ff4d4f) 9%,
+    var(--ant-color-bg-container, #fff) 82%
+  );
+  border: 1px solid
+    color-mix(in srgb, var(--ant-error-color, #ff4d4f) 14%, var(--ant-color-border, #eee) 72%);
+  color: var(--ant-error-color, #ff4d4f);
+}
+
+/* ===================================================================
+   ReservationListForDate
+ =================================================================== */
+.cardList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.datePickerContainer {
+  flex: 0 0 auto;
+  min-width: 140px;
+  margin-left: 12px;
+}
+
+.reservationNumberLine {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* ===================================================================
+   Reserve Modal
+ =================================================================== */
+.availabilityCard {
+  border-radius: 8px;
+  background: var(--ant-color-fill-secondary, var(--ant-color-bg-container, #fff));
+  border: 1px solid var(--ant-color-border, #eee);
+}
+.availabilityNumber {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--ant-color-text, #0a0a0a);
+}
+
+.availabilityHint {
+  margin-top: 8px;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+}
+
+.itemIconWrapper {
+  font-size: 26px;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  display: flex;
+  align-items: center;
+}
+.itemIconWrapper svg {
+  color: inherit;
+  stroke: currentColor;
+}
+.itemIcon {
+  display: inline-block;
+}
+
+/* ===================================================================
+   Reservation Cancel Confirmation Modal
+ =================================================================== */
+.confirmModalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.confirmModalActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}

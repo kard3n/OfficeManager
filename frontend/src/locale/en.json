@@ -1,0 +1,800 @@
+{
+  "translation": {
+    "common": {
+      "edit": "Edit",
+      "refresh": "Refresh",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "save": "Save",
+      "create": "Create",
+      "close": "Close",
+      "loading": "Loading...",
+      "deleteConfirm": "Are you sure to delete?",
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "yesterday": "Yesterday",
+      "show": "Show",
+      "hide": "Hide",
+      "unknown": "Unknown",
+      "errorOccurred": "An error occurred",
+      "until": "until",
+      "back": "Back",
+      "next": "Next"
+    },
+
+    "layout": {
+      "mainHeaderTitle": "{{appTitle}}",
+      "headerSubtitle": "Central administration",
+      "menu": {
+        "mainMenu": "Main menu",
+        "dashboard": "Dashboard",
+        "management": "Management",
+        "rooms": "Room planning",
+        "parking": "Parking",
+        "plants": "Plant care",
+        "reports": "Reports",
+        "services": "Services",
+        "coffee": "Coffee machine",
+        "lunch": "Lunch",
+        "games": "Games",
+        "system": "System",
+        "configuration": {
+          "title": "Configuration",
+          "rooms": "Rooms",
+          "restaurants": "Restaurants",
+          "reporting": "Reports"
+        },
+        "usermanagement": "User Management"
+      },
+      "userMenu": {
+        "logout": "Log out",
+        "logoutConfirm": "Do you want to log out?",
+        "profile": "Profile"
+      }
+    },
+
+    "login": {
+      "description": "Sign in with your GitLab credentials",
+      "buttonText": "Sign in with GitLab"
+    },
+
+    "dashboard": {
+      "title": "Dashboard",
+      "subtitle": "Welcome back! Here is an overview of current activities.",
+      "roomsTodayTitle": "Room bookings",
+      "roomsTodaySubtitle": "Available rooms",
+      "spotsFreeTitle": "Parking",
+      "spotsFreeSubtitle": "Available parking spots",
+      "coffeeTaskTodayTitle": "Coffee machine cleaning",
+      "nextReservationsParkingTitle": "Parking",
+      "nextReservationsParkingSubtitle": "Spot reserved for you",
+      "nextReservationsParkingWaitingSubtitle": "You are on the waiting list",
+      "nextActivitiesWateringSubtitle": "Water plant",
+      "nextActivitiesWateringSubstituteSubtitle": "Substitute: Water plant",
+      "nextActivitiesFertilizingSubtitle": "Fertilize plant",
+      "nextActivitiesFertilizingSubstituteSubtitle": "Substitute: Fertilize plant",
+      "nextActivitiesCoffeeTitle": "Coffee machine",
+      "nextActivitiesCoffeeSubtitle": "Cleaning service",
+      "nextActivitiesTitle": "Next activities",
+      "nextActivitiesSubtitle": "Upcoming tasks in the next 7 days",
+      "nextReservationsTitle": "Next reservations",
+      "nextReservationsSubtitle": "Room and parking reservations in the next 7 days",
+      "openInquiriesTitle": "Open inquiries",
+      "openInquiriesSubtitle": "inquiries to be answered"
+    },
+
+    "rooms": {
+      "title": "Room planning",
+      "subtitle": "Reserve rooms and check availabilities",
+      "primaryButton": "Reserve room",
+      "roomType": {
+        "office": "Office",
+        "conference": "Conference room",
+        "singleOffice": "Single office",
+        "other": "Other room"
+      },
+      "name": "Name",
+      "location": "Location",
+      "capacity": "Capacity",
+      "type": "Type",
+      "loadFailed": "Failed to load data",
+      "reservationDetails": {
+        "title": "Reservation details",
+        "subtitle": "Information for room occupancy",
+        "cancelReservation": "Cancel reservation",
+        "roomName": "Room",
+        "date": "Date",
+        "timeSpan": "Time span",
+        "wholeDay": "Whole day",
+        "user": "Reserved by",
+        "reason": "Reason",
+        "cancelSuccess": "Reservation has been cancelled successfully",
+        "cancelFailed": "Failed to cancel reservation"
+      },
+      "createReservation": {
+        "title": "Reserve a room",
+        "subtitle": "Choose room and date for your reservation",
+        "room": "Room",
+        "roomRequired": "Please select a room",
+        "date": "Date",
+        "dateRequired": "Please select a date",
+        "from": "From",
+        "until": "Until",
+        "wholeDay": "Whole day",
+        "reason": "Reason for your reservation",
+        "reasonPlaceholder": "e.g. team meeting, client meeting, workshop",
+        "book": "Reserve",
+        "place": "Seat",
+        "places": "Seats",
+        "createSuccess": "Room has been reserved successfully",
+        "createFailed": "Failed to reserve room",
+        "timeValidationFailed": "Please either choose \"Ganzer Tag\" or select a start and end time",
+        "wholeDayNotPossible": "This room can not be reserved for the whole day as there are already reservations for this date.",
+        "noFreeStartSlot": "On this day, the room is fully booked."
+      },
+      "occupancyCard": {
+        "title": "Reservations",
+        "hourlyReservable": "Rooms that can be reserved for half-hour periods",
+        "hourlyRoomTypes": "Single offices & conference rooms",
+        "dailyReservable": "Rooms that can be reserved for the entire day",
+        "dailyRoomTypes": "Single offices & offices",
+        "room": "Room",
+        "type": "Type",
+        "capacity": "Capacity",
+        "legend": {
+          "reservedByYou": "Reserved by you",
+          "reservedByOthers": "Reserved by others"
+        }
+      },
+      "allRooms": "All rooms",
+      "reserve": "Reserve",
+      "reservationStatus": {
+        "wholeDayFree": "Free for the entire day",
+        "wholeDayOccupied": "Occupied for the entire day",
+        "freeUntil": "free until {{time}}",
+        "occupiedUntil": "occupied until {{time}}"
+      }
+    },
+
+    "parking": {
+      "title": "Parking",
+      "subtitle": "Reserve and manage your parking spaces",
+      "primaryButton": "Reserve parking spot",
+      "totalSpotsTitle": "Total parking spaces",
+      "totalSpotsHint": "Spaces available",
+      "availableTodayTitle": "Available today",
+      "availableTodayHint": "Free spots",
+      "myReservationsTitle": "My reservations",
+      "mySpotMainYes": "Parking spot reserved",
+      "mySpotMainNo": "No parking spot reserved",
+      "mySpotSubYes": "You have a parking spot today",
+      "mySpotSubNo": "You don't have a parking spot today",
+      "card": {
+        "spotLabel": "Parking spot reserved",
+        "cancel": "Cancel",
+        "userUnknown": "Unknown user"
+      },
+      "cancelConfirmText": "Do you really want to cancel the reservation for {{date}}?",
+      "cancelConfirmOk": "Yes, cancel",
+      "cancelConfirmCancel": "Cancel",
+      "cancelledMessage": "Reservation cancelled",
+      "reserveModalTitle": "Reserve parking",
+      "reserveModalSubtitle": "Select a date. If available, you will get a spot. Otherwise you'll be added to the waiting list.",
+      "dateLabel": "Select date",
+      "availableSpotsTitle": "Available parking spaces",
+      "waitingLabel": "On the waiting list",
+      "reserveAction": "Reserve",
+      "reserveSuccessMessage": "Reservation successful",
+      "reserveWaitingSuccessMessage": "You have been added to the waiting list",
+      "reserveError": "Failed to reserve",
+      "cancelFailed": "Failed to cancel reservation",
+      "calendar": {
+        "legend": {
+          "reserved": "Reserved",
+          "waiting": "On waiting list",
+          "full": "Full"
+        },
+        "weekdays": [ "Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+      },
+      "myReservationsSubtitle": "Your reservations and waiting list entries",
+      "todayOverviewTitle": "Daily overview",
+      "todayOverviewSubtitle": "Reservations for a specific date",
+      "reservedLabel": "Reserved ({{count}})",
+      "alreadyReservedBox": "You already have a parking spot for this day",
+      "onWaitingBox": "You are on the waiting list for this day",
+      "noSpotsFullMessage": "There are no parking spaces available for this day. Please join the waiting list to get a spot if one becomes available."
+    },
+
+    "plants": {
+      "title": "Plant care",
+      "subtitle": "Care and overview of your plants",
+      "plant": "Plant",
+      "newPlant": "New plant",
+      "myPlants": "My plants",
+      "myPlantsSubtitle": "Plants you are responsible for",
+      "waterToday": "Water today",
+      "waterTodaySubtitle": "Plants",
+      "fertilizeSoon": "Fertilize soon",
+      "fertilizeSoonSubtitle": "next 7 days",
+      "waterSoon": "Water soon",
+      "waterSoonSubtitle": "next 3 days",
+      "lastWatered": "Last watered",
+      "nextWater": "Next watering",
+      "lastFertilized": "Last fertilized",
+      "nextFertilize": "Next fertilizing",
+      "substitute": "Substitute",
+      "gossed": "Watered",
+      "fertilized": "Fertilized",
+      "tabs": {
+        "myPlants": "My plants",
+        "allPlants": "All plants",
+        "carePlan": "Care plan"
+      },
+      "plan": {
+        "waterTitle": "Watering plan",
+        "waterSubtitle": "Upcoming watering dates",
+        "fertilizeTitle": "Fertilizing plan",
+        "fertilizeSubtitle": "Upcoming fertilizing dates"
+      },
+      "allPlantsSubtitle": "All plants in the office",
+      "action": {
+        "watered": "Watered",
+        "fertilized": "Fertilized"
+      },
+      "inDays": "In {{count}} days",
+      "daysShort": "({{count}} days)",
+      "addModal": {
+        "title": "Add new plant",
+        "subtitle": "Create a new plant in the system",
+        "editTitle": "Edit plant",
+        "editSubtitle": "Here you can edit the plant"
+      },
+      "deleteConfirmTitle": "Delete plant",
+      "deleteConfirmContent": "This action will permanently delete the plant. Continue?",
+      "deleteSuccess": "Plant deleted",
+      "deleteError": "Failed to delete plant",
+      "fields": {
+        "name": "Plant name",
+        "nameRequired": "Please enter a name",
+        "namePlaceholder": "e.g. Monstera Deliciosa",
+        "location": "Location",
+        "locationRequired": "Please enter a location",
+        "locationPlaceholder": "e.g. Entrance, kitchen...",
+        "caretaker": "Caretaker",
+        "caretakerRequired": "Please select a caretaker",
+        "caretakerPlaceholder": "Select person",
+        "substituteRequired": "Please select a substitute",
+        "substitutePlaceholder": "Select person",
+        "startDate": "Start date",
+        "startDateRequired": "Please enter start date",
+        "endDate": "End date",
+        "endDateRequired": "Please enter end date",
+        "lastWatered": "Last watered",
+        "lastWateredRequired": "Please enter the date of last watering",
+        "lastFertilized": "Last fertilized",
+        "lastFertilizedRequired": "Please enter the date of last fertilizing",
+        "wateringInterval": "Watering interval (days)",
+        "wateringIntervalRequired": "Please enter watering interval",
+        "fertilizeInterval": "Fertilizing interval (days)",
+        "fertilizeIntervalRequired": "Please enter fertilizing interval"
+      },
+      "substituteModal": {
+        "title": "Request substitute",
+        "subtitle": "Ask someone to take care of {{plantName}} for a specific period of time.",
+        "setButton": "Request substitute"
+      },
+      "createSuccess": "Plant created",
+      "createError": "Failed to create plant",
+      "updateSuccess": "Plant updated",
+      "updateError": "Failed to update plant",
+      "substituteSuccess": "Substitute requested successfully",
+      "substituteError": "Failed to request substitute",
+      "loadError": "Failed to load plants",
+      "substituteUntil": "You are substitute until {{date}}"
+    },
+
+    "reports": {
+      "title": "Reports",
+      "subtitle": "Overview of all reports",
+      "tabs": {
+        "openReports": "Open reports",
+        "reportsInProgress": "In progress",
+        "closedReports": "Closed reports"
+      },
+      "tiles": {
+        "openReports": "Open reports",
+        "openReportsSubtitle": "Awaiting processing",
+        "inProgressReports": "In progress",
+        "inProgressReportsSubtitle": "Currently being processed",
+        "numberResponsible": "Your reports",
+        "numberResponsibleSubtitle": "You are responsible"
+      },
+      "openReports": "Open reports",
+      "openReportsSubtitle": "Reports that are not yet being processed",
+      "inProgressReports": "In progress",
+      "inProgressReportsSubtitle": "Reports currently being processed",
+      "closedReports": "Closed reports",
+      "closedReportsSubtitle": "Already completed reports",
+      "takeOver": "Take over",
+      "close": "Close",
+      "reportedBy": "Reported by",
+      "takenOverBy": "Taken over by",
+      "closedBy": "Closed by",
+      "noOpenReports": "No open reports",
+      "noInProgressReports": "No reports in progress",
+      "noClosedReports": "No closed reports",
+      "assignSuccess": "Report taken over successfully",
+      "assignFailed": "Failed to take over report",
+      "resolveSuccess": "Report closed successfully",
+      "resolveFailed": "Failed to close report",
+      "create": {
+        "button": "Create report",
+        "title": "Create report",
+        "selectCategory": "Select category",
+        "selectItem": "Select item",
+        "selectItemPlaceholder": "Select item...",
+        "descriptionLabel": "Description (optional)",
+        "descriptionPlaceholder": "What happened?",
+        "submit": "Submit report",
+        "submitSuccess": "Report submitted successfully",
+        "submitFailed": "Failed to submit report. Please try again.",
+        "existingOpen": {
+          "prefix": "There is already an open report in the same area by",
+          "suffix": "."
+        },
+        "existingInProgress": {
+          "prefix": "There is already a report in the same area by",
+          "middle": "being handled by",
+          "suffix": "."
+        }
+      }
+    },
+
+    "coffee": {
+      "title": "Coffee machine",
+      "subtitle": "Manage coffee machine cleaning duties",
+      "requestTaskSwitch": "Request swap",
+      "recalculate": "Re-assign",
+      "TasksCalendar": {
+        "title": "Cleaning schedule",
+        "subtitle": "Assignments for coffee machine cleaning"
+      },
+      "calendar": {
+        "yourTaskLegend": "Your duties"
+      },
+      "switchModal": {
+        "title": "Request task switch",
+        "subtitle": "Here you can request a switch of your cleaning duty. Select your current duty and the duty you want to switch with.",
+        "myTaskDate": "My cleaning day",
+        "myTaskDateRequired": "Please select your cleaning day",
+        "selectMyTaskDate": "Select day",
+        "otherTaskDate": "Other cleaning day",
+        "otherTaskDateRequired": "Please select a day to switch with",
+        "selectOtherTaskDate": "Select day",
+        "requestButton": "Request switch",
+        "info": "The switch request will be sent to the selected person. Once confirmed, the dates will be swapped."
+      },
+      "switchRequestSuccess": "Switch request sent successfully",
+      "switchRequestError": "Failed to send switch request",
+      "recalculateModal": {
+        "title": "Re-assign coffee machine tasks",
+        "subtitle": "Here you can recalculate all cleaning duties within the selected range.",
+        "startDate": "From",
+        "startDateRequired": "Please select a start date",
+        "endDate": "Until",
+        "endDateRequired": "Please select an end date",
+        "recalculateButton": "Re-assign"
+      },
+      "recalculateSuccess": "Cleaning duties re-assigned successfully",
+      "recalculateError": "Failed to re-assign cleaning duties",
+      "tiles": {
+        "todayLabel": "Cleaning duty",
+        "noOne": "No one",
+        "todayYou": "You are responsible today",
+        "todaySomeone": "Responsible today",
+        "nextOwnLabel": "Next own duty",
+        "nextOwnInDays": "In {{count}} days",
+        "nextOwnNone": "No upcoming duty",
+        "nextOwnHint": "Your next cleaning duty",
+        "numDrinkersLabel": "Coffee drinkers",
+        "numDrinkersHint": "Number of participating coffee drinkers"
+      }
+    },
+
+    "lunch": {
+      "title": "Lunch",
+      "subtitle": "Manage polls for restaurants and lunch orders",
+      "newLunchEventAction": "Create new lunch event",
+      "votingEvents": "Open polls",
+      "votingEventsSubtitle": "Events for which the restaurant can be voted",
+      "orderingEvents": "Open orders",
+      "orderingEventsSubtitle": "Events for which orders can be submitted",
+      "closedEvents": "Closed",
+      "closedEventsSubtitle": "Events from the past",
+      "openSectionTitle": "Open polls & orders",
+      "openSectionSubtitle": "Vote for restaurants or submit your order",
+      "archivedSectionTitle": "Closed lunch events",
+      "archivedSectionSubtitle": "Past events ({{nrClosedEvents}})",
+      "currentPollSubtitle": "Currently in voting phase -<wbr/> Restaurant is yet to be chosen",
+      "restaurantSubtitle": "Restaurant",
+      "votingTagLabel": "Voting",
+      "orderingTagLabel": "Ordering",
+      "closedTagLabel": "Closed",
+      "nrOrderPositions": "{{num}} Orders",
+      "nrOrderPosition": "{{num}} Order",
+      "nrParticipants": "{{num}} Participants",
+      "nrParticipant": "{{num}} Participant",
+      "votingDeadline": "Voting deadline",
+      "orderDeadline": "Order deadline",
+      "notice": "Notice",
+      "noNotice": "(No notice)",
+      "menu": "Menu",
+      "poll": {
+        "title": "Vote for a restaurant",
+        "leading": "Leading",
+        "votes": "{{nrOfVotes}} Votes",
+        "vote": "{{nrOfVotes}} Vote",
+        "submit": "Submit vote"
+      },
+      "positions": {
+        "title": "All orders ({{nrOrderPositions}})",
+        "myOrder": "My order",
+        "orderItemPlaceholder": "e.g. Pizza Margherita (big) / Nr. 16 / ...",
+        "submit": "Submit order",
+        "changeOrder": "Change order",
+        "itemRequired": "Please enter an order item"
+      },
+      "pdf": {
+        "name": "Name",
+        "item": "Order",
+        "export": "Export (PDF)"
+      },
+      "newLunchEvent": {
+        "title": "Create a new lunch event",
+        "subtitle": "Set up a new poll for your team",
+        "create": "Create lunch event",
+        "date": "Date of the lunch event",
+        "dateRequired": "Please select a date",
+        "votingDeadline": "Voting deadline",
+        "votingDeadlineRequired": "Please select a voting deadline",
+        "orderDeadline": "Order deadline",
+        "orderDeadlineRequired": "Please select an order deadline",
+        "restaurants": "Restaurant that can be voted for",
+        "restaurantsRequired": "Please select at least one restaurant",
+        "noRestaurantsAvailable": "No restaurants available",
+        "notice": "Notice",
+        "noticeExtra": "General hint for the lunch event. Can be updated later on."
+      },
+      "loadFailed": "Error while loading data",
+      "guestOrder": {
+        "title": "Lunch Order",
+        "subtitle": "Submit an order for our lunch together",
+        "orderingCurrentlyNotPossible": "Ordering is currently not possible",
+        "yourName": "Your name",
+        "yourNameRequired": "Please enter your name",
+        "yourNamePlaceholder": "First Name and Last Name",
+        "yourOrder": "Your order",
+        "yourOrderRequired": "Please enter your order",
+        "yourOrderPlaceholder": "Dish, Number, Special requests, ...",
+        "submit": "Submit order",
+        "openMenu": "Open menu",
+        "successTitle": "Your order has been submitted successfully"
+      },
+      "cancelOwnOrder": {
+        "title": "Cancel Order",
+        "description": "Are you sure you want to cancel your order?",
+        "confirmText": "Cancel Order",
+        "success": "Your order has been cancelled successfully",
+        "failed": "Error during cancelling your order"
+      },
+      "cancelOrder": {
+        "title": "Delete order",
+        "description": "Are you sure you want to delete the order of {{name}} ({{orderItem}})?",
+        "confirmText": "Delete",
+        "success": "Order has been deleted successfully",
+        "failed": "Error during deletion of the order"
+      },
+      "closeOrderingPhase": {
+        "title": "Close ordering phase",
+        "description": "Are you sure you want to close the ordering phase prematurely? This action can't be undone.",
+        "confirmText": "Close ordering phase",
+        "success": "Ordering phase closed successfully",
+        "failed": "Failed to close ordering phase"
+      },
+      "closeVotingPhase": {
+        "title": "Close voting phase",
+        "description": "Are you sure you want to close the voting phase prematurely? This action can't be undone.",
+        "setWinningRestaurant": "Choose the restaurant to order from:",
+        "confirmText": "Close voting phase",
+        "success": "Voting phase closed successfully",
+        "failed": "Failed to close voting phase"
+      },
+      "editNotice": {
+        "title": "Change notice",
+        "description": "Change the hint that is displayed while ordering",
+        "success": "Notice updated successfully",
+        "failed": "Failed to update the notice"
+      },
+      "copyExternalUrl": "Copy url for guests",
+      "copied": "Copied",
+      "copyFailed": "Failed to copy. Try copying the url yourself:",
+      "voteFailed": "Failed to vote",
+      "voteSuccess": "Voted successfully",
+      "orderFailed": "Failed to submit your order",
+      "orderSuccess": "Your order has been submitted successfully",
+      "createLunchEventFailed": "Failed to create lunch event",
+      "createLunchEventSuccess": "Created lunch event successfully"
+    },
+
+    "games": {
+      "title": "Games",
+      "subtitle": "Round Table Soccer",
+      "startGame": "Start game",
+      "continueGame": "Continue game",
+      "tiles": {
+        "topScorerLabel": "Top scorer",
+        "topScorerHint": "{{count}} goals in total",
+        "mostWinsLabel": "Most wins",
+        "mostWinsHint": "{{count}} games won",
+        "mostEliminationsLabel": "Most eliminations",
+        "mostEliminationsHint": "{{count}} eliminations",
+        "gamesPlayedLabel": "Rounds played",
+        "gamesPlayedHint": "Total number of rounds"
+      },
+      "newGame": {
+        "title": "New game",
+        "selectPlayer": "Select player...",
+        "add": "Add",
+        "minPlayersHint": "{{count}} more player(s) needed",
+        "errorCreate": "Failed to create game"
+      },
+      "setup": {
+        "title": "Starting lineup",
+        "red": "Red",
+        "blue": "Blue",
+        "keeper": "Keeper",
+        "striker": "Striker",
+        "pos": {
+          "redKeeper": "Red – Keeper",
+          "redStriker": "Red – Striker",
+          "blueStriker": "Blue – Striker",
+          "blueKeeper": "Blue – Keeper"
+        },
+        "queueTitle": "Queue",
+        "removeFromQueue": "Remove from queue",
+        "select": "Select",
+        "change": "Change",
+        "randomHint": "Random"
+      },
+      "game": {
+        "title": "Game in progress",
+        "tapToScore": "Tap = goal",
+        "redGoalLabel": "Goal for red",
+        "blueGoalLabel": "Goal for blue",
+        "goalError": "Failed to register goal",
+        "removeError": "Failed to remove player",
+        "end": "End game",
+        "endError": "Failed to end game",
+        "eliminated": "Eliminated",
+        "queueEmpty": "No players in queue",
+        "skipError": "Failed to skip player",
+        "endQueueTooltip": "The game can only be ended when the queue is empty",
+        "addPlayer": "Add player",
+        "addError": "Failed to add player"
+      },
+      "stats": {
+        "sectionTitle": "Your Statistics",
+        "winsLossesTitle": "Wins & Losses",
+        "winsLossesSubtitle": "Your game results",
+        "goalsTitle": "Goals",
+        "goalsSubtitle": "Goals scored and conceded",
+        "wins": "Wins",
+        "losses": "Losses",
+        "winRate": "Win Rate",
+        "totalGames": "{{count}} games total",
+        "totalGamesLabel": "Total games",
+        "goalsScored": "Scored Goals",
+        "goalsConceded": "Conceded Goals",
+        "savesMade": "Assists as Goalkeeper",
+        "noData": "No games played yet",
+        "loadError": "Failed to load statistics"
+      },
+      "leaderboard": {
+        "title": "Leaderboard",
+        "subtitle": "Top players",
+        "rank": "#",
+        "player": "Player",
+        "games": "Games",
+        "wins": "Wins",
+        "losses": "Losses",
+        "winRateScore": "Score",
+        "winRateScorePoints": "Score: {{points}}",
+        "winRate": "Win Rate",
+        "goals": "Goals",
+        "conceded": "Conceded",
+        "noData": "No player data available",
+        "youLabel": "You",
+        "awards": {
+          "bestScorer": "Top Scorer",
+          "mostConceded": "Most Conceded Goals",
+          "mostActive": "Most Active",
+          "bestWinRateScore": "Best Score",
+          "goals": "Goals",
+          "conceded": "Conceded Goals",
+          "games": "Games"
+        }
+      }
+    },
+
+    "configuration": {
+      "title": "Configuration",
+      "reporting": {
+        "title": "Report Configuration",
+        "displayName": "Display name",
+        "displayNameRequired": "Please enter a display name",
+        "icon": "Icon",
+        "iconRequired": "Please select an icon",
+        "category": "Category",
+        "categoryRequired": "Please select a category",
+        "tabs": {
+          "categories": "Categories",
+          "items": "Items"
+        },
+        "categories": {
+          "form": {
+            "create": "Create new category",
+            "edit": "Edit category"
+          },
+          "createSuccess": "Category created",
+          "createFailed": "Failed to create category",
+          "updateSuccess": "Category updated",
+          "updateFailed": "Failed to update category",
+          "deleteSuccess": "Category deleted",
+          "deleteFailed": "Failed to delete category",
+          "deleteConfirm": {
+            "title": "Delete category",
+            "description": "Do you really want to delete the category \"{{name}}\"?"
+          }
+        },
+        "items": {
+          "form": {
+            "create": "Create new item",
+            "edit": "Edit item"
+          },
+          "createSuccess": "Item created",
+          "createFailed": "Failed to create item",
+          "updateSuccess": "Item updated",
+          "updateFailed": "Failed to update item",
+          "deleteSuccess": "Item deleted",
+          "deleteFailed": "Failed to delete item",
+          "deleteConfirm": {
+            "title": "Delete item",
+            "description": "Do you really want to delete the item \"{{name}}\"?"
+          }
+        }
+      },
+      "rooms": {
+        "title": "Rooms",
+        "form": {
+          "create": "Create new room",
+          "edit": "Edit room",
+          "nameRequired": "Please enter a name",
+          "locationRequired": "Please enter a location",
+          "typeRequired": "Please select a type"
+        },
+        "deleteConfirm": {
+          "title": "Delete room",
+          "description": "Are you sure you want to delete the room \"{{roomName}}\"? It is irreversible and all reservations for this room will be deleted as well."
+        },
+        "loadFailed": "Failed to load rooms",
+        "createFailed": "Failed to create the room",
+        "createSuccess": "Room has been created successfully",
+        "updateFailed": "Failed to update the room",
+        "updateSuccess": "Room has been updated successfully",
+        "deleteFailed": "Failed to delete the room",
+        "deleteSuccess": "Room has been deleted successfully"
+      },
+      "restaurants": {
+        "title": "Restaurants",
+        "loadFailed": "Failed to load restaurants",
+        "createFailed": "Failed to create the restaurant",
+        "createSuccess": "Restaurant has been created successfully",
+        "updateFailed": "Failed to update the restaurant",
+        "updateSuccess": "Restaurant has been updated successfully",
+        "deleteFailed": "Failed to delete the restaurant. It could still be referenced by an active lunch event.",
+        "deleteSuccess": "Restaurant has been deleted successfully",
+        "restaurant": {
+          "name": "Name",
+          "menuUrl": "URL of the menu",
+          "category": "Category",
+          "icon": "Icon"
+        },
+        "form": {
+          "nameRequired": "Please enter the name of the restaurant",
+          "categoryRequired": "Please enter the category of the restaurant",
+          "iconRequired": "Please select an icon",
+          "menuUrlPlaceholder": "https://www.pizza-paradiso.de/menu",
+          "wrongUrlPrefix": "URL must start with http:// or https://",
+          "invalidUrl": "Invalid URL",
+          "create": "Create a new restaurant",
+          "edit": "Update restaurant"
+        },
+        "deleteConfirm": {
+          "title": "Delete restaurant",
+          "description": "Are you sure you want to delete the restaurant \"{{restaurantName}}\"?"
+        }
+      }
+    },
+
+    "userManagement": {
+      "title": "User Management",
+      "loadFailed": "Error while loading users",
+      "profilePicture": "Profile Picture",
+      "username": "Name",
+      "preferredUsername": "Username",
+      "drinksCoffee": "Drinks coffee",
+      "roles": "Roles",
+      "updateCoffeeFailed": "Changing the coffee drinking status failed",
+      "updateRolesFailed": "Failed to update roles",
+      "noRoles": "No roles assigned",
+      "editRoles": {
+        "title": "Edit roles",
+        "subtitle": "Edit the roles of {{username}}:"
+      },
+      "role": {
+        "admin": "Administrator",
+        "user": "User",
+        "lunchResponsible": "Responsible for lunch",
+        "reportsResponsible": "Responsible for reports"
+      }
+    },
+
+    "requests": {
+      "loading": "Loading...",
+      "noRequests": "No requests",
+      "accept": "Accept",
+      "decline": "Decline",
+      "withdraw": "Withdraw",
+      "coffeeSwitch": "Coffee swap",
+      "plantSubstitute": "Substitute",
+      "pendingTitle": "Pending Requests",
+      "pendingSubtitle": "Your pending requests",
+      "incomingTitle": "Incoming Requests",
+      "incomingSubtitle": "Requests you need to respond to",
+      "noPending": "No pending requests",
+      "noIncoming": "No incoming requests",
+      "acceptFailed": "Failed to accept request",
+      "declineFailed": "Failed to decline request"
+    },
+
+    "profile": {
+      "title": "Profile",
+      "subtitle": "Manage personal preferences",
+      "info": {
+        "title": "Personal Information",
+        "profilePicture": "Profile Picture",
+        "profilePictureDescription": "Specified on GitLab",
+        "username": "Name",
+        "preferredUsername": "Username",
+        "roles": "Roles",
+        "noRoles": "No roles assigned"
+      },
+      "preferences": {
+        "title": "Preferences",
+        "subtitle": "Your personal settings",
+        "coffee": {
+          "title": "Coffee Drinker",
+          "subtitle": "I drink coffee and participate in the cleaning schedule",
+          "activeTag": "Active in cleaning schedule",
+          "activeTagDescription": "You are scheduled for the coffee machine cleaning schedule.",
+          "hint": {
+            "title": "Note: ",
+            "text": "Only users marked as coffee drinkers are included in the coffee machine's cleaning schedule."
+          },
+          "changedMessage": "Your status \"Coffee Drinker\" has been updated successfully",
+          "changedFailed": "Updating your status \"Coffee Drinker\" failed"
+        }
+      }
+    }
+  }
+}

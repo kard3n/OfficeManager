@@ -1,0 +1,151 @@
+/* Component-specific styles for GameSetupView.
+   Shared overlay/field layout lives in GameFullscreen.module.css. */
+
+/* ===== Content ===== */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 24px;
+  gap: 28px;
+}
+
+/* ===== Setup card (position + circle + select) ===== */
+.setupCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--ant-color-border, #eee);
+  background: var(--ant-color-bg-container, #fff);
+}
+
+.setupCardRed {
+  border-left: 3px solid rgba(239, 68, 68, 0.6);
+}
+
+.setupCardBlue {
+  border-right: 3px solid rgba(59, 130, 246, 0.6);
+}
+
+.setupCardTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.setupCircle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.circleRed {
+  border-color: rgba(239, 68, 68, 0.7);
+  color: #ef4444;
+}
+
+.circleBlue {
+  border-color: rgba(59, 130, 246, 0.7);
+  color: #3b82f6;
+}
+
+.circleEmpty {
+  border-style: dashed;
+  border-color: var(--ant-color-border, #ddd);
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.25));
+}
+
+.setupCardInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.setupCardLabel {
+  font-size: 10px;
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.25));
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.setupCardName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ant-color-text, #0a0a0a);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.setupCardNameRandom {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.25));
+  font-style: italic;
+}
+
+/* ===== Foosball field (decorative only) ===== */
+.field {
+  flex: 1;
+  background: #166534;
+  border-top: 2px solid #14532d;
+  border-bottom: 2px solid #14532d;
+  min-height: 180px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ===== Queue ===== */
+.queueSection {
+  width: 100%;
+  max-width: 800px;
+  background: var(--ant-color-bg-container, #fff);
+  border: 1px solid var(--ant-color-border, #eee);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.queueHeader {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ant-color-text-secondary, rgba(0, 0, 0, 0.45));
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.queueList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* ===== Responsive (component-specific overrides) ===== */
+
+@media (max-width: 900px) {
+  .setupCard {
+    flex: 1;
+  }
+}
+
+@media (max-width: 499px) {
+  .setupCard {
+    flex: none;
+  }
+}

@@ -1,0 +1,118 @@
+.tabsRow {
+  margin-top: 16px;
+}
+
+/* ===================================================================
+   Modal Styles
+ =================================================================== */
+.modalSubtitle {
+  margin-bottom: 16px;
+}
+
+.modalSubtitleText {
+  font-size: 14px;
+  color: rgba(0, 0, 0, 0.45);
+}
+
+.formFieldRow {
+  display: flex;
+  gap: 12px;
+}
+
+.formFieldFull {
+  flex: 1;
+}
+
+.formFieldFixed {
+  width: 170px;
+}
+
+/* ===================================================================
+   Plant Plan
+ =================================================================== */
+.carePlanRow {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .tabsRow {
+    width: 100%;
+  }
+}
+
+/* ===================================================================
+   Plant Tile
+ =================================================================== */
+
+.listItemTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+.listItemLeft {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex: 1 1 auto;
+}
+.listItemActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 1 auto;
+  min-width: 0;
+}
+.actionButtons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.listItemDetails {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 12px;
+  gap: 8px;
+  padding-left: 60px;
+}
+
+@media (max-width: 600px) {
+  .listItemTop {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .listItemActions {
+    width: 100%;
+    margin-top: 8px;
+    justify-content: flex-start;
+  }
+  .actionButtons {
+    width: 100%;
+    gap: 8px;
+    justify-content: flex-start;
+  }
+  .listItemDetails {
+    padding-left: 0;
+  }
+  .actionButtons > :global(button) {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+}
+.listItemTexts {
+  display: flex;
+  flex-direction: column;
+}
+.listItemTitle {
+  font-weight: 600;
+}
+
+.errorMessage {
+  color: var(--ant-error-color, #d93025);
+  margin-bottom: 8px;
+}

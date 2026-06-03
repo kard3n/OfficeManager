@@ -1,0 +1,65 @@
+stages:
+  - build
+  - lint
+  - test
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+
+# Backend
+test-backend:
+  stage: test
+  image: gradle:9.1-jdk21-corretto
+  before_script:
+    - cd backend
+    - chmod +x gradlew
+  script:
+    - ./gradlew clean test
+  artifacts:
+    when: always
+    reports:
+      junit: backend/build/test-results/test/TEST-*.xml
+    paths:
+      - backend/build/reports/tests/test
+
+build-backend:
+  stage: build
+  image: gradle:9.1-jdk21-corretto
+  before_script:
+    - cd backend
+    - chmod +x gradlew
+  script:
+    - ./gradlew clean build
+
+# Frontend
+build-frontend:
+  stage: build
+  image: node:25-alpine3.21
+  before_script:
+    - cd frontend
+    - npm ci
+  script:
+    - npm run build
+
+# Currently disabled as no tests are configured for the backend
+#test-frontend:
+#  stage: test
+#  image: node:25-alpine3.21
+#  before_script:
+#    - cd frontend
+#    - npm ci
+#  script:
+#    - npm run test
+
+# Lint. So far only frontend
+lint-frontend:
+  stage: lint
+  image: node:25-alpine3.21
+  before_script:
+    - cd frontend
+    - npm ci
+  script:
+    - npm run lint
+
+

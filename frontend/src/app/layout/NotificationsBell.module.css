@@ -1,0 +1,67 @@
+.container {
+  position: relative;
+  display: inline-block;
+}
+
+.bellButton {
+  background: transparent;
+  border: none;
+  color: var(--ant-color-text, #0a0a0a);
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: var(--ant-color-primary, #2563eb);
+  color: white;
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 12px;
+}
+
+.dropdown {
+  position: absolute;
+  right: 0;
+  width: 380px;
+  background: var(--ant-color-bg-container, #fff);
+  border: 1px solid var(--ant-color-border, #eee);
+  border-radius: 8px;
+  z-index: 1000;
+  overflow: hidden;
+  line-height: normal;
+}
+
+@media (max-width: 480px) {
+  .dropdown {
+    position: fixed;
+    left: 50%;
+    right: auto;
+    top: 72px;
+    transform: translateX(-50%);
+    width: calc(100vw - 24px);
+    max-width: 380px;
+  }
+}
+
+.header {
+  padding: 12px 16px;
+  font-weight: 600;
+  border: 1px solid var(--ant-color-border, #eee);
+  font-size: 14px;
+}
+
+.list {
+  max-height: 360px;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+}

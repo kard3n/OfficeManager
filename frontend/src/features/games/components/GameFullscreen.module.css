@@ -1,0 +1,286 @@
+/* ===================================================================
+   Shared full-screen game overlay styles
+   Used by ActiveGameView and GameSetupView
+=================================================================== */
+
+/* ===== Full-screen overlay ===== */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: var(--ant-color-bg-layout, #f5f5f5);
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+/* ===== Top bar ===== */
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 24px;
+  background: var(--ant-color-bg-container, #fff);
+  border-bottom: 1px solid var(--ant-color-border, #eee);
+  flex-shrink: 0;
+}
+
+.topBarTitle {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ant-color-text, #0a0a0a);
+}
+
+/* ===== Field section: team columns + field ===== */
+.fieldSection {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+/* ===== Team player columns ===== */
+.teamColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  min-width: 150px;
+  max-width: 210px;
+}
+
+/* ===== Field outer wrapper — handles layout space for rotation on mobile ===== */
+.fieldWrap {
+  flex: 0 0 380px;
+  display: flex;
+  align-items: stretch;
+}
+
+/* ===== Table wrapper (goals + field) ===== */
+.tableWrapper {
+  flex: 1;
+  display: flex;
+  align-items: stretch;
+}
+
+/* ===== Goals ===== */
+.goal {
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.goalRed {
+  background: rgba(239, 68, 68, 0.12);
+  border: 2px solid rgba(239, 68, 68, 0.35);
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  color: #ef4444;
+}
+
+.goalBlue {
+  background: rgba(59, 130, 246, 0.12);
+  border: 2px solid rgba(59, 130, 246, 0.35);
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+  color: #3b82f6;
+}
+
+/* ===== Field decorations (non-interactive) ===== */
+.fieldRedZone {
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 50%;
+  background: rgba(239, 68, 68, 0.07);
+  pointer-events: none;
+}
+
+.fieldBlueZone {
+  position: absolute;
+  right: 0; top: 0; bottom: 0;
+  width: 50%;
+  background: rgba(59, 130, 246, 0.07);
+  pointer-events: none;
+}
+
+.centerLine {
+  position: absolute;
+  left: 50%;
+  top: 8%; bottom: 8%;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.centerCircle {
+  position: absolute;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  pointer-events: none;
+}
+
+.rod {
+  position: absolute;
+  top: 0; bottom: 0;
+  width: 3px;
+  background: rgba(255, 255, 255, 0.09);
+  pointer-events: none;
+}
+
+/* ===== Player rows ===== */
+.playerRow {
+  display: flex;
+  align-items: center;
+  padding: 7px 10px;
+  background: var(--ant-color-fill-secondary, rgba(0, 0, 0, 0.02));
+  border-radius: 8px;
+  border: 1px solid var(--ant-color-border, #eee);
+}
+
+.playerRowIndex {
+  color: var(--ant-color-text-tertiary, rgba(0, 0, 0, 0.25));
+  font-size: 12px;
+  min-width: 22px;
+}
+
+.playerRowName {
+  flex: 1;
+  font-size: 14px;
+  color: var(--ant-color-text, #0a0a0a);
+}
+
+/* ===== Responsive ===== */
+
+/* --- Medium (500–900px): landscape field, player cards side by side --- */
+@media (max-width: 900px) {
+  .fieldSection {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .teamColumn {
+    flex-direction: row;
+    max-width: 420px;
+    width: 100%;
+    gap: 8px;
+  }
+
+  /* Landscape field — explicitly reset any small-breakpoint overrides so
+     transitioning small→medium always produces the correct layout. */
+  .fieldWrap {
+    flex: none;
+    width: 380px;
+    margin: 0 auto;
+    /* resets from small */
+    height: auto;
+    position: static;
+    overflow: visible;
+  }
+
+  .tableWrapper {
+    /* resets from small */
+    position: static;
+    width: auto;
+    height: auto;
+    top: auto;
+    left: auto;
+    transform: none;
+    flex: 1;
+  }
+
+  /* resets from small */
+  .goal {
+    writing-mode: vertical-rl;
+  }
+
+  .goalLabel {
+    display: inline;
+    transform: none;
+    white-space: normal;
+  }
+
+  .topBar {
+    flex-wrap: nowrap;
+    padding: 14px 24px;
+    gap: 0;
+  }
+
+  .topBarTitle {
+    width: auto;
+    text-align: left;
+    order: 0;
+  }
+}
+
+/* --- Small (< 500px): portrait field via 90° CW rotation, title separate --- */
+@media (max-width: 499px) {
+  /* Players back to stacked column */
+  .teamColumn {
+    flex-direction: column;
+    max-width: none;
+  }
+
+  /*
+   * Portrait field via 90° CW rotation:
+   * fieldWrap reserves portrait space (220 × 380),
+   * tableWrapper keeps landscape dims and rotates inside.
+   */
+  .fieldWrap {
+    width: 220px;
+    height: 380px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tableWrapper {
+    position: absolute;
+    width: 380px;
+    height: 220px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(90deg);
+    display: flex;
+    align-items: stretch;
+    flex: none;
+  }
+
+  /*
+   * Goal label: counter-rotate only the inner span so the text reads
+   * horizontally in the viewport. Net rotation: 90° CW (parent) + -90° (span) = 0° visible.
+   */
+  .goal {
+    writing-mode: horizontal-tb;
+  }
+
+  .goalLabel {
+    display: inline-block;
+    transform: rotate(-90deg);
+    white-space: nowrap;
+  }
+
+  /* Title on its own row above the buttons */
+  .topBar {
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 10px 16px;
+  }
+
+  .topBarTitle {
+    width: 100%;
+    text-align: center;
+    order: -1;
+  }
+}
